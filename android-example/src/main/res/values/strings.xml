@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mutfak AI Örnek</string>
+    <string name="open_chat">Şef ile konuş</string>
+    <string name="cart_empty">Sepet boş — asistandan menü seçin.</string>
+    <string name="cart_result">%1$s\n%2$d kalem · toplam %3$.2f %4$s</string>
+    <string name="missing_key">local.properties içine mutfakai.apiKey ekleyin (panelden mk_test_sdk_… üretin).</string>
+</resources>
